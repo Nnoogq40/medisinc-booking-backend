@@ -1,4 +1,4 @@
-# 🏥 MediSinc API — Booking & Appointment Management System
+#MediSinc API — Booking & Appointment Management System
 
 ![Java 17](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen?style=for-the-badge&logo=springboot)
